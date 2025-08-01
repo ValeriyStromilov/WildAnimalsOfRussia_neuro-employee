@@ -1,0 +1,3 @@
+DATA_DIR = './data'
+CHUNK_SIZE = 512
+SIMILARITY_TOP_K = 10

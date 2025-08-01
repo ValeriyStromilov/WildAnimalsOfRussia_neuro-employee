@@ -1,0 +1,9 @@
+#имя файла .gitignore
+
+#игнор файла key.env
+key.env
+
+#игнор других конфиденциальных файлов
+*.EnvironmentError
+
+__pycache__
